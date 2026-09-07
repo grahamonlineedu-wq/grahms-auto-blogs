@@ -1,0 +1,14 @@
+{
+  "name": "grahms-auto-blogs",
+  "version": "1.0.0",
+  "description": "Grahm's Auto-Blogs Editorial Affiliate Site",
+  "scripts": {
+    "build": "echo 'No build required for static assets'"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.7.0",
+    "pg": "^8.11.3"
+  }
+}
+
