@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Grahm's Auto-Blogs</title>
+  <link>https://YOUR-VERCEL-DOMAIN.vercel.app</link>
+  <description>Modern Vehicle Tech & Affiliate Reviews</description>
+  
+    <item>
+      <title>Lucid Air Sapphire Range Test & Tech Specs</title>
+      <link>https://YOUR-VERCEL-DOMAIN.vercel.app/#benchmarks</link>
+      <description>Deep dive into 1,200 HP and 34-inch curved glass cockpit architecture.</description>
+      <pubDate>Mon, 07 Sep 2026 22:09:48 GMT</pubDate>
+    </item>
+</channel>
+</rss>
