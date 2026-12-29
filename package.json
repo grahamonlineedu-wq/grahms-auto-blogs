@@ -1,14 +1,25 @@
 {
   "name": "grahms-auto-blogs",
   "version": "1.0.0",
-  "description": "Grahm's Auto-Blogs Editorial Affiliate Site",
+  "description": "Grahms Automobile Hub - Luxury EVs & Executive Mobility Reviews",
+  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "build": "echo 'No build required for static assets'"
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "start": "vercel --prod"
   },
   "dependencies": {
-    "dotenv": "^16.4.5",
+    "@vercel/postgres": "^0.10.0",
     "groq-sdk": "^0.7.0",
-    "pg": "^8.11.3"
-  }
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "author": "Grahms Automobile Hub",
+  "license": "MIT"
 }
-

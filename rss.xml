@@ -1,15 +1,62 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0">
-<channel>
-  <title>Grahm's Auto-Blogs</title>
-  <link>https://YOUR-VERCEL-DOMAIN.vercel.app</link>
-  <description>Modern Vehicle Tech & Affiliate Reviews</description>
-  
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:media="http://search.yahoo.com/mrss/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Grahms Automobile Hub</title>
+    <link>https://grahms-auto-blogs.vercel.app</link>
+    <atom:link href="https://grahms-auto-blogs.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Luxury EVs & Executive Mobility: Tesla, Lucid, Porsche Reviews & 820+ HP Benchmarks</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 29 Dec 2026 14:05:00 +0100</lastBuildDate>
+    <image>
+      <url>https://grahms-auto-blogs.vercel.app/logo-192x192.png</url>
+      <title>Grahms Automobile Hub</title>
+      <link>https://grahms-auto-blogs.vercel.app</link>
+    </image>
+    
     <item>
-      <title>Lucid Air Sapphire Range Test & Tech Specs</title>
-      <link>https://YOUR-VERCEL-DOMAIN.vercel.app/#benchmarks</link>
-      <description>Deep dive into 1,200 HP and 34-inch curved glass cockpit architecture.</description>
-      <pubDate>Mon, 07 Sep 2026 22:09:48 GMT</pubDate>
+      <title>The Art of Modern Mobility: Tesla Roadster Review</title>
+      <link>https://grahms-auto-blogs.vercel.app/posts/tesla-roadster-review</link>
+      <guid isPermaLink="true">https://grahms-auto-blogs.vercel.app/posts/tesla-roadster-review</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description><![CDATA[Reviewing the next-gen Tesla Roadster: 0-60 in 1.9s, 620-mile range, and SpaceX package. The future of executive electric mobility. #TeslaRoadster #ElectricVehicles #LuxuryEVs #GrahmsAuto]]></description>
+      <content:encoded><![CDATA[
+        <p>Reviewing the next-gen Tesla Roadster: 0-60 in 1.9s, 620-mile range, and SpaceX package.</p>
+        <img src="https://grahms-auto-blogs.vercel.app/assets/tesla-roadster-1000x1500.jpg" alt="Tesla Roadster" />
+      ]]></content:encoded>
+      <media:content url="https://grahms-auto-blogs.vercel.app/assets/tesla-roadster-1000x1500.jpg" medium="image" width="1000" height="1500" />
+      <media:thumbnail url="https://grahms-auto-blogs.vercel.app/assets/tesla-roadster-1000x1500.jpg" />
     </item>
-</channel>
+
+    <item>
+      <title>Engineered to Inspire: Lucid Air Sapphire 1,200 HP Test</title>
+      <link>https://grahms-auto-blogs.vercel.app/posts/lucid-air-sapphire-test</link>
+      <guid isPermaLink="true">https://grahms-auto-blogs.vercel.app/posts/lucid-air-sapphire-test</guid>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 +0100</pubDate>
+      <description><![CDATA[Lucid Air Sapphire range test & 34-inch curved glass cockpit overview. 1,200 HP executive sedan with 427-mile range. #LucidAir #EVReview #LuxurySedan #GrahmsAuto]]></description>
+      <content:encoded><![CDATA[
+        <p>Lucid Air Sapphire range test & 34-inch curved glass cockpit overview. 1,200 HP executive sedan.</p>
+        <img src="https://grahms-auto-blogs.vercel.app/assets/lucid-air-1000x1500.jpg" alt="Lucid Air Sapphire" />
+      ]]></content:encoded>
+      <media:content url="https://grahms-auto-blogs.vercel.app/assets/lucid-air-1000x1500.jpg" medium="image" width="1000" height="1500" />
+      <media:thumbnail url="https://grahms-auto-blogs.vercel.app/assets/lucid-air-1000x1500.jpg" />
+    </item>
+
+    <item>
+      <title>Porsche Taycan Turbo GT: Track Weapon Meets Luxury</title>
+      <link>https://grahms-auto-blogs.vercel.app/posts/porsche-taycan-turbo-gt</link>
+      <guid isPermaLink="true">https://grahms-auto-blogs.vercel.app/posts/porsche-taycan-turbo-gt</guid>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 +0100</pubDate>
+      <description><![CDATA[Porsche Taycan Turbo GT review: 1,092 HP, Porsche Active Ride, and Nurburgring lap record. #PorscheTaycan #ElectricSportsCar #GrahmsAuto]]></description>
+      <content:encoded><![CDATA[
+        <p>Porsche Taycan Turbo GT review: 1,092 HP, Porsche Active Ride, and Nurburgring lap record.</p>
+        <img src="https://grahms-auto-blogs.vercel.app/assets/porsche-taycan-1000x1500.jpg" alt="Porsche Taycan Turbo GT" />
+      ]]></content:encoded>
+      <media:content url="https://grahms-auto-blogs.vercel.app/assets/porsche-taycan-1000x1500.jpg" medium="image" width="1000" height="1500" />
+      <media:thumbnail url="https://grahms-auto-blogs.vercel.app/assets/porsche-taycan-1000x1500.jpg" />
+    </item>
+    
+  </channel>
 </rss>
